@@ -1,0 +1,180 @@
+# Broad health-only profile. Align enabled streams with Huawei-approved access.
+# No missing-permission errors are silently treated as empty data.
+[export]
+timezone = "Asia/Yerevan"
+overlap_days = 3
+output_dir = "exports"
+state_dir = "data"
+
+[workouts]
+enabled = true
+# All workout types, with summaries and requested detailed measurements.
+# Extend this list with approved atomic types for your sports.
+detail_types = [
+  "com.huawei.instantaneous.exercise_heart_rate",
+  "com.huawei.instantaneous.speed",
+  "com.huawei.instantaneous.steps.rate",
+  "com.huawei.instantaneous.altitude",
+  "com.huawei.continuous.steps.delta",
+  "com.huawei.continuous.distance.delta",
+  "com.huawei.continuous.calories.burnt",
+]
+
+[[streams]]
+name = "weight_and_body_composition"
+kind = "samples"
+data_type = "com.huawei.instantaneous.body_weight"
+
+[[streams]]
+name = "height"
+kind = "samples"
+data_type = "com.huawei.instantaneous.height"
+
+[[streams]]
+name = "steps"
+kind = "samples"
+data_type = "com.huawei.continuous.steps.delta"
+
+[[streams]]
+name = "daily_steps"
+kind = "daily"
+data_type = "com.huawei.continuous.steps.delta"
+
+[[streams]]
+name = "distance"
+kind = "samples"
+data_type = "com.huawei.continuous.distance.delta"
+
+[[streams]]
+name = "daily_distance"
+kind = "daily"
+data_type = "com.huawei.continuous.distance.delta"
+
+[[streams]]
+name = "calories"
+kind = "samples"
+data_type = "com.huawei.continuous.calories.burnt"
+
+[[streams]]
+name = "daily_calories"
+kind = "daily"
+data_type = "com.huawei.continuous.calories.burnt"
+
+[[streams]]
+name = "exercise_intensity"
+kind = "samples"
+data_type = "com.huawei.continuous.exercise_intensity.v2"
+
+[[streams]]
+name = "daily_exercise_intensity"
+kind = "daily"
+data_type = "com.huawei.continuous.exercise_intensity.v2"
+
+[[streams]]
+name = "heart_rate"
+kind = "samples"
+data_type = "com.huawei.instantaneous.heart_rate"
+
+[[streams]]
+name = "resting_heart_rate"
+kind = "samples"
+data_type = "com.huawei.instantaneous.resting_heart_rate"
+
+[[streams]]
+name = "stress"
+kind = "samples"
+data_type = "com.huawei.instantaneous.stress"
+
+[[streams]]
+name = "spo2"
+kind = "samples"
+data_type = "com.huawei.instantaneous.spo2"
+
+[[streams]]
+name = "body_temperature"
+kind = "samples"
+data_type = "com.huawei.instantaneous.body.temperature"
+
+[[streams]]
+name = "skin_temperature"
+kind = "samples"
+data_type = "com.huawei.instantaneous.skin.temperature"
+
+[[streams]]
+name = "blood_pressure"
+kind = "samples"
+data_type = "com.huawei.instantaneous.blood_pressure"
+
+[[streams]]
+name = "blood_glucose"
+kind = "samples"
+data_type = "com.huawei.instantaneous.blood_glucose"
+
+[[streams]]
+name = "continuous_glucose"
+kind = "samples"
+data_type = "com.huawei.cgm_blood_glucose"
+
+[[streams]]
+name = "vo2max"
+kind = "samples"
+data_type = "com.huawei.vo2max"
+
+[[streams]]
+name = "heart_rate_variability"
+kind = "samples"
+data_type = "com.huawei.heart_rate_variability"
+
+[[streams]]
+name = "breathing_rate"
+kind = "samples"
+data_type = "com.huawei.instantaneous.breathe_rate"
+
+[[streams]]
+name = "sleep_apnea"
+kind = "samples"
+data_type = "com.huawei.obstructive_sleep_apnea"
+
+[[streams]]
+name = "emotion"
+kind = "samples"
+data_type = "com.huawei.emotion"
+
+[[streams]]
+name = "sleep"
+kind = "health"
+data_type = "com.huawei.health.record.sleep"
+sub_types = ["com.huawei.continuous.sleep.fragment", "com.huawei.sleep.on_off_bed_record"]
+
+[[streams]]
+name = "ecg"
+kind = "health"
+data_type = "com.huawei.continuous.ecg_record"
+
+[[streams]]
+name = "tachycardia"
+kind = "health"
+data_type = "com.huawei.health.record.tachycardia"
+sub_types = ["com.huawei.instantaneous.heart_rate"]
+
+[[streams]]
+name = "bradycardia"
+kind = "health"
+data_type = "com.huawei.health.record.bradycardia"
+sub_types = ["com.huawei.instantaneous.heart_rate"]
+
+[[streams]]
+name = "arrhythmia"
+kind = "health"
+data_type = "com.huawei.health.record.arrhythmia_result"
+
+[[streams]]
+name = "dynamic_blood_pressure"
+kind = "health"
+data_type = "com.huawei.health.record.dynamic_bp"
+
+[[streams]]
+name = "menstrual_cycle"
+kind = "health"
+data_type = "com.huawei.health.record.menstrual_cycle"
+sub_types = ["com.huawei.continuous.menstrual_flow", "com.huawei.dysmenorrhoea"]

@@ -1,0 +1,36 @@
+[project]
+name = "huawei-health-export"
+version = "0.1.0"
+description = "Read-only Huawei Health JSON exporter with resumable daily sync"
+readme = "README.md"
+authors = [
+    { name = "Nikita Muromtsev", email = "grafniksan@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "filelock>=3.32.6",
+    "httpx>=0.28.1",
+    "python-dotenv>=1.2.3",
+    "tzdata>=2026.4",
+    "xlrd>=2.0.1",
+]
+
+[project.scripts]
+huawei-health-export = "huawei_health_export.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.6,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.7",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "SIM"]

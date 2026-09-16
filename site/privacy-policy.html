@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy - Huawei Health Personal Export</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="site-config.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Huawei Health Personal Export · Effective date: 16 September 2026</p>
+
+      <p>Huawei Health Personal Export is a private, self-hosted utility operated by <span data-developer></span>. It reads health and fitness information from Huawei Health only after the account owner has granted authorization. The utility is intended for one account owner to keep a personal local backup and later import the data into a private spreadsheet.</p>
+
+      <h2>Information processed</h2>
+      <p>Depending on the permissions granted in Huawei Health, the utility may process body measurements and body composition, activity totals, exercise records, sleep, heart rate, stress, SpO2, body temperature, and other health information selected by the account owner. It also stores OAuth access and refresh tokens required to make scheduled exports.</p>
+
+      <h2>Purpose and legal basis</h2>
+      <p>The information is processed only to authorize the account, download the requested Huawei Health data, keep a local JSON backup, and support the account owner's own analysis. Authorization is voluntary and can be withdrawn at any time in Huawei Health or the HUAWEI ID settings.</p>
+
+      <h2>Storage and disclosure</h2>
+      <p>Exports and OAuth tokens are stored on the account owner's self-hosted computer or server. The utility does not operate a cloud database, sell data, use advertising, or disclose health data to other users. Huawei receives requests necessary to provide its Health Service Kit API under its own terms and privacy policy.</p>
+
+      <h2>Retention and deletion</h2>
+      <p>The account owner controls retention. Local JSON exports, tokens, and the local synchronization state can be deleted from the server at any time. Revoking Huawei authorization stops subsequent API access; deleting local files removes the corresponding local copy.</p>
+
+      <h2>Security</h2>
+      <p>The account owner is responsible for securing the local server, limiting access to its files, and keeping client secrets and OAuth tokens out of source control and public messages.</p>
+
+      <h2>Health information</h2>
+      <p>This utility is not a medical device and does not provide medical advice, diagnosis, or treatment. Do not use exported data for emergency or clinical decisions.</p>
+
+      <h2>Changes and contact</h2>
+      <p>This policy may be updated when the utility or its data processing changes. The current version is published on this page. For questions or requests concerning local processing, contact <a data-email></a>.</p>
+
+      <footer><a href="user-agreement.html">User Agreement</a></footer>
+    </main>
+    <script>
+      const config = window.SITE_CONFIG;
+      document.querySelectorAll('[data-developer]').forEach((item) => { item.textContent = config.developerName; });
+      document.querySelectorAll('[data-email]').forEach((item) => { item.href = `mailto:${config.contactEmail}`; item.textContent = config.contactEmail; });
+    </script>
+  </body>
+</html>

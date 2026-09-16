@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+data/
+exports/
+prepared_huawei/
+.pytest_cache/
+.ruff_cache/
+tmp/

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Agreement - Huawei Health Personal Export</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="site-config.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>User Agreement</h1>
+      <p class="meta">Huawei Health Personal Export · Effective date: 16 September 2026</p>
+
+      <p>Huawei Health Personal Export is a private, self-hosted utility operated by <span data-developer></span>. By authorizing it, you confirm that you control the HUAWEI ID and Huawei Health data being exported.</p>
+
+      <h2>Service purpose</h2>
+      <p>The utility is designed to read authorized Huawei Health information and save a local JSON backup for personal use. It does not write health records back to Huawei Health, provide a public data-sharing service, or make medical assessments.</p>
+
+      <h2>Authorization</h2>
+      <p>You choose which Huawei Health permissions to grant. You may withdraw authorization in Huawei Health or HUAWEI ID settings. Withdrawal prevents future data access but does not delete files already stored on your own server.</p>
+
+      <h2>Your responsibilities</h2>
+      <ul>
+        <li>Use the utility only with an account and data you are authorized to access.</li>
+        <li>Protect the server, client secret, OAuth tokens, and exported files.</li>
+        <li>Review the requested permissions before granting them.</li>
+        <li>Do not use the exported data as a substitute for professional medical advice.</li>
+      </ul>
+
+      <h2>Availability and changes</h2>
+      <p>The utility depends on Huawei Health Service Kit and HUAWEI ID. Huawei may change API behavior, permissions, regional availability, or authorization requirements. The operator may change or stop the utility when needed for personal use or security.</p>
+
+      <h2>Contact</h2>
+      <p>For questions about this utility, contact <a data-email></a>.</p>
+
+      <footer><a href="privacy-policy.html">Privacy Policy</a></footer>
+    </main>
+    <script>
+      const config = window.SITE_CONFIG;
+      document.querySelectorAll('[data-developer]').forEach((item) => { item.textContent = config.developerName; });
+      document.querySelectorAll('[data-email]').forEach((item) => { item.href = `mailto:${config.contactEmail}`; item.textContent = config.contactEmail; });
+    </script>
+  </body>
+</html>
