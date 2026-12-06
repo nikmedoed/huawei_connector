@@ -1,0 +1,23 @@
+[Unit]
+Description=Daily Huawei Health private cloud export
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=2h
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/huawei-health-connector
+Environment=PYTHONPATH=/opt/huawei-health-connector/src
+ExecStart=/opt/huawei-health-connector/.venv/bin/python -m huawei_health_export.private_cloud --session /opt/huawei-health-connector/data/private_session.json --output /opt/huawei-health-connector/data/private_cloud
+ExecStartPost=/opt/huawei-health-connector/.venv/bin/python -m huawei_health_export.sheets_sync --config /opt/huawei-health-connector/data/sheets_config.json --input /opt/huawei-health-connector/data/private_cloud
+UMask=0077
+TimeoutStartSec=30min
+Restart=on-failure
+RestartSec=15min
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/huawei-health-connector/data
+

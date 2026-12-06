@@ -10,6 +10,7 @@ requires-python = ">=3.12"
 dependencies = [
     "filelock>=3.32.6",
     "httpx>=0.28.1",
+    "openpyxl>=3.1.5",
     "python-dotenv>=1.2.3",
     "tzdata>=2026.4",
     "xlrd>=2.0.1",
@@ -17,6 +18,8 @@ dependencies = [
 
 [project.scripts]
 huawei-health-export = "huawei_health_export.cli:main"
+huawei-health-private = "huawei_health_export.private_cloud:main"
+huawei-health-sheets = "huawei_health_export.sheets_sync:main"
 
 [build-system]
 requires = ["uv_build>=0.11.6,<0.12.0"]

@@ -11,6 +11,8 @@ wheels/
 .env
 data/
 exports/
+Exports/
+output/
 prepared_huawei/
 .pytest_cache/
 .ruff_cache/

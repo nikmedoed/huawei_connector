@@ -1,0 +1,11 @@
+[Unit]
+Description=Export Huawei Health after midnight
+
+[Timer]
+OnCalendar=*-*-* 00:05:00 Asia/Yerevan
+Persistent=true
+AccuracySec=1s
+Unit=huawei-health-export.service
+
+[Install]
+WantedBy=timers.target
